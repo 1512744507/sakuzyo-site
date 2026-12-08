@@ -5,6 +5,13 @@
 
 纯 HTML + CSS + 原生 JavaScript，**零依赖、无构建步骤**。
 
+## 在线地址
+
+**https://1512744507.github.io/sakuzyo-site/**
+
+（由本仓库的 `main` 分支经 GitHub Pages 直接发布；仓库地址
+https://github.com/1512744507/sakuzyo-site ）
+
 ## 页面结构（7 个页面）
 
 | 文件 | 页面 | 内容 |
@@ -62,19 +69,35 @@ npx serve .
 
 ## GitHub Pages 发布
 
+本站已按下面步骤发布完成，可直接对照操作复现：
+
 1. 新建仓库并推送：
 
    ```bash
    git init -b main
    git add .
    git commit -m "feat: sakuzyo 介绍站"
-   git remote add origin https://github.com/<用户名>/<仓库名>.git
+   git remote add origin git@github.com:1512744507/sakuzyo-site.git
    git push -u origin main
    ```
 
 2. 仓库 **Settings → Pages** → Source 选择 **Deploy from a branch**，
    分支 `main`、目录 `/ (root)` → Save。
-3. 等待构建完成，访问 `https://<用户名>.github.io/<仓库名>/`。
+3. 等待构建完成，访问 **https://1512744507.github.io/sakuzyo-site/**。
+
+> 推送使用 SSH 公钥认证。本机密钥位于
+> `C:\Users\lingyue\.ssh\id_ed25519_github`，
+> 对应的 `~/.ssh/config` 已写入对应主机条目：
+>
+> ```
+> Host github.com
+>     HostName github.com
+>     User git
+>     IdentityFile C:/Users/lingyue/.ssh/id_ed25519_github
+>     IdentitiesOnly yes
+> ```
+>
+> 私钥只保存在本机，GitHub 账号上只登记了公钥。
 
 ## 资料来源与版权
 
